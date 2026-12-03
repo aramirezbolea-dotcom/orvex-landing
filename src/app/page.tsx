@@ -37,12 +37,12 @@ export default async function Home() {
             {offer.active && (
               <Link
                 href="/servicios"
-                className="mb-6 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-white py-1.5 pl-1.5 pr-4 text-sm font-medium text-dark shadow-sm hover:border-primary transition-colors"
+                className="mb-6 inline-flex max-w-full items-center gap-3 rounded-full border border-primary/20 bg-white py-2 pl-2 pr-4 text-sm font-medium leading-tight text-dark shadow-sm hover:border-primary transition-colors"
               >
-                <span className="rounded-full bg-primary px-2 py-0.5 text-xs font-bold text-white">
+                <span className="inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-full bg-primary px-3 py-1.5 text-xs font-bold leading-none text-white">
                   Hasta -{LAUNCH_OFFER.percent}%
                 </span>
-                <span>
+                <span className="min-w-0">
                   Oferta de lanzamiento
                   {offer.spotsLeft !== null ? (
                     <span> · {spotsLeftText(offer)}</span>
@@ -50,7 +50,7 @@ export default async function Home() {
                     <span className="hidden sm:inline"> {spotsLeftText(offer)}</span>
                   )}
                 </span>
-                <span aria-hidden="true">→</span>
+                <span aria-hidden="true" className="shrink-0">→</span>
               </Link>
             )}
             <p className="text-sm font-semibold tracking-widest text-primary uppercase">
