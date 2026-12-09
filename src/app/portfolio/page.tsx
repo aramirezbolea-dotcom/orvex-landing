@@ -108,7 +108,7 @@ export default function Portfolio() {
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-gray-600">
               He hecho webs de ejemplo de cada plan, con negocios
-              inventados (reformas y peluquería), para que veas qué recibes en cada uno. Pronto
+              inventados, para que veas qué recibes en cada uno. Pronto
               estarán aquí las webs de mis primeros clientes.
             </p>
           </div>
@@ -131,6 +131,7 @@ export default function Portfolio() {
                     </span>
                     <span className="text-sm text-dark">
                       <span className="font-semibold">
+                        {project.plan === "CUSTOM" && <span className="mr-1 font-normal text-gray-500">desde</span>}
                         {euros(PLANS[project.plan].price)}
                       </span>
                     </span>

@@ -27,7 +27,7 @@ export default function ContactPage() {
             </h1>
             <p className="mt-4 text-gray-600 leading-relaxed">
               Escríbeme por WhatsApp, llámame o rellena el formulario y te
-              responderé en menos de 24 horas con una propuesta personalizada
+              responderé en menos de 24 horas laborables con una propuesta personalizada
               y sin compromiso.
             </p>
 
@@ -120,7 +120,7 @@ export default function ContactPage() {
                   <h3 className="font-semibold text-dark">
                     Tiempo de respuesta
                   </h3>
-                  <p className="text-sm text-gray-600">Menos de 24 horas</p>
+                  <p className="text-sm text-gray-600">Menos de 24 horas laborables</p>
                 </div>
               </div>
 
@@ -261,7 +261,7 @@ function ContactForm({ initialPlan }: { initialPlan: PlanValue }) {
             Mensaje enviado
           </h3>
           <p className="mt-2 text-gray-600">
-            Te responderé en menos de 24 horas. Gracias por confiar en
+            Te responderé en menos de 24 horas laborables. Gracias por confiar en
             Vexel.
           </p>
           <button

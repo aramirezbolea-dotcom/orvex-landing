@@ -12,7 +12,7 @@ export default function Footer() {
               <Logo tone="light" />
             </h3>
             <p className="mt-3 text-sm leading-relaxed">
-              Diseño y desarrollo webs para negocios. Hablas siempre
+              Diseño y desarrollo de webs para negocios. Hablas siempre
               directamente conmigo, sin intermediarios.
             </p>
           </div>

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { REVISION_ROUNDS } from "@/lib/terms";
+import { MONTHLY_CHANGES, REVISION_ROUNDS } from "@/lib/terms";
 import { WHATSAPP_URL } from "@/lib/contact";
 import WhatsAppIcon from "@/components/whatsapp-icon";
 import HeroVideo from "@/components/hero-video";
@@ -110,7 +110,7 @@ export default function Home() {
                   />
                 ),
                 title: "Mantenimiento incluido",
-                desc: "Me encargo de todo: hosting, actualizaciones, seguridad y los cambios que necesites cada mes.",
+                desc: `Me encargo de todo: hosting, actualizaciones, seguridad y hasta ${MONTHLY_CHANGES} cambios pequeños al mes.`,
               },
             ].map((item) => (
               <div
