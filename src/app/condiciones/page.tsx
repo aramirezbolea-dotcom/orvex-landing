@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/site";
 import Link from "next/link";
 import { PHONE_DISPLAY } from "@/lib/contact";
-import { LAUNCH_OFFER } from "@/lib/plans";
 import {
   FREE_MAINTENANCE_DAYS,
   MONTHLY_CHANGES,
@@ -209,17 +208,7 @@ export default function Condiciones() {
         </div>
 
         <div className="space-y-3">
-          <h2 className="text-xl font-semibold text-dark">12. Oferta de lanzamiento</h2>
-          <p>
-            Los {LAUNCH_OFFER.spots} primeros clientes que aceptan una propuesta pagan un precio de
-            lanzamiento más bajo en el precio de la web (hasta un {LAUNCH_OFFER.percent}% menos, según el
-            plan, y el precio exacto es el que ves en la página de servicios). A cambio, me das tu
-            opinión y me dejas enseñar tu web en mi portfolio. La cuota mensual no cambia.
-          </p>
-        </div>
-
-        <div className="space-y-3">
-          <h2 className="text-xl font-semibold text-dark">13. Tus datos</h2>
+          <h2 className="text-xl font-semibold text-dark">12. Tus datos</h2>
           <p>
             Cómo trato tus datos personales está en la{" "}
             <Link href="/privacidad" className="text-primary underline hover:text-primary-dark">

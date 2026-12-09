@@ -24,19 +24,17 @@ import {
   Database,
   ChevronDown,
 } from "lucide-react";
-import { LAUNCH_OFFER, PLANS, discountPercent, euros } from "@/lib/plans";
-import { currentPrice, getLaunchOffer, spotsLeftText } from "@/lib/launch-offer";
+import { PLANS, euros } from "@/lib/plans";
 import { MONTHLY_CHANGES } from "@/lib/terms";
 import Faq, { questions as faqQuestions } from "@/components/faq";
 import JsonLd from "@/components/json-ld";
 import { SITE_URL, pageMetadata } from "@/lib/site";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const offer = await getLaunchOffer();
-  const from = euros(currentPrice(PLANS.STARTER, offer));
+  const from = euros(PLANS.STARTER.price);
   return pageMetadata({
     title: "Planes y precios de diseño web para negocios",
-    description: `Planes de diseño web desde ${from}${offer.active ? " con la oferta de lanzamiento" : ""}. Landing pages, webs multipágina, tiendas online y desarrollo a medida, con hosting, SSL y mantenimiento incluidos.`,
+    description: `Planes de diseño web desde ${from}. Landing pages, webs multipágina, tiendas online y desarrollo a medida, con hosting, SSL y mantenimiento incluidos.`,
     path: "/servicios",
   });
 }
@@ -69,7 +67,7 @@ const plans = [
       { text: "Soporte por email y WhatsApp", included: true },
       { text: "Blog", included: false },
       { text: "Múltiples páginas", included: false },
-      { text: "Sistema de reservas (extra desde 200€)", included: false },
+      { text: "Sistema de reservas (extra desde 60€)", included: false },
       { text: "Tienda online", included: false },
     ],
     automations: [] as string[],
@@ -193,7 +191,7 @@ const plans = [
 ];
 
 // Extra mensual «Ficha de Google y SEO local»: se muestra en la tarjeta de SEO y en la lista de extras.
-const SEO_FOLLOWUP_PRICE = "49€/mes";
+const SEO_FOLLOWUP_PRICE = "25€/mes";
 
 const allFeatures = [
   {
@@ -284,13 +282,13 @@ const addOns = [
   {
     icon: CalendarClock,
     title: "Sistema de reservas",
-    price: "Desde 200€",
+    price: "Desde 60€",
     desc: "Tus clientes eligen día y hora desde la web y te llega un aviso con la cita. Es para el plan Starter: desde el plan Professional ya viene incluido.",
   },
   {
     icon: Database,
     title: "Migración de tu web antigua",
-    price: "Desde 150€",
+    price: "Desde 60€",
     desc: "Si ya tienes web, recojo yo los textos y las fotos de la antigua, los coloco en la nueva y redirijo las direcciones viejas para no perder las visitas que llegan desde Google.",
   },
   {
@@ -302,14 +300,12 @@ const addOns = [
   {
     icon: PenLine,
     title: "Redacción de textos",
-    price: "Desde 100€",
+    price: "Desde 40€",
     desc: "Los textos son todo lo que se lee en tu web: la presentación de tu negocio, tus servicios, el «quiénes somos»… Si no los tienes, los escribo yo. Me cuentas tu negocio en una llamada y te devuelvo los textos listos para publicar, para hasta 5 páginas o secciones. Tú los lees y puedes pedir cambios una vez. Si tu web es más grande, te lo presupuesto antes.",
   },
 ];
 
-export default async function Servicios() {
-  const offer = await getLaunchOffer();
-
+export default function Servicios() {
   // Datos estructurados: los planes con su precio y las preguntas frecuentes de esta página.
   const jsonLd = {
     "@context": "https://schema.org",
@@ -364,33 +360,6 @@ export default async function Servicios() {
             </p>
           </div>
 
-          {offer.active && (
-            <div className="mt-12 flex flex-col gap-4 rounded-2xl border border-primary/20 bg-primary/5 p-6 sm:flex-row sm:items-center sm:justify-between">
-              <div>
-                <p className="text-xs font-bold uppercase tracking-widest text-primary">
-                  Oferta de lanzamiento
-                </p>
-                <p className="mt-1 text-lg font-bold text-dark">
-                  Hasta -{LAUNCH_OFFER.percent}% en el precio inicial para los{" "}
-                  {offer.spots} primeros clientes
-                  {offer.spotsLeft !== null && (
-                    <span className="text-primary"> · {spotsLeftText(offer)}</span>
-                  )}
-                </p>
-                <p className="mt-1 text-sm text-gray-600">
-                  A cambio, me das tu opinión y me dejas enseñar tu web en
-                  el portfolio. La cuota mensual se mantiene igual.
-                </p>
-              </div>
-              <Link
-                href="/contacto"
-                className="shrink-0 rounded-xl bg-primary px-6 py-3 text-center text-sm font-semibold text-white hover:bg-primary-dark transition-colors"
-              >
-                Quiero mi plaza
-              </Link>
-            </div>
-          )}
-
           {/* Plan cards */}
           <div className="mt-8 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5">
             {plans.map((plan) => (
@@ -418,20 +387,10 @@ export default async function Servicios() {
                   />
                   <h2 className="text-xl font-bold">{plan.name}</h2>
                   <p className="text-sm opacity-80 mt-1">{plan.tagline}</p>
-                  {offer.active && (
-                    <div className="mt-4 flex items-center gap-2 text-sm">
-                      <s className="opacity-70">
-                        <span className="sr-only">Antes </span>
-                        {euros(plan.price)}
-                      </s>
-                      <span className="rounded-full bg-white/20 px-2 py-0.5 text-xs font-bold">
-                        -{discountPercent(plan)}%
-                      </span>
-                    </div>
-                  )}
-                  <div className={`flex items-baseline gap-1 ${offer.active ? "" : "mt-4"}`}>
+                  <div className="mt-4 flex items-baseline gap-1">
                     <span className="text-3xl font-extrabold">
-                      {euros(currentPrice(plan, offer))}
+                      {plan.key === "CUSTOM" && <span className="mr-1 text-base font-semibold opacity-80">desde</span>}
+                      {euros(plan.price)}
                     </span>
                     <span className="text-sm opacity-70">único</span>
                   </div>
