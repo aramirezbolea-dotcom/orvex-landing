@@ -542,11 +542,11 @@ export default function Servicios() {
             </p>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="mt-12 flex flex-wrap justify-center gap-4">
             {addOns.map((addon) => (
               <div
                 key={addon.title}
-                className="bg-white border border-dashed border-gray-300 rounded-lg p-5 space-y-2 hover:shadow-md transition-shadow"
+                className="w-full sm:w-[calc(50%-0.5rem)] lg:w-[calc(33.333%-0.667rem)] bg-white border border-dashed border-gray-300 rounded-lg p-5 space-y-2 hover:shadow-md transition-shadow"
               >
                 <div className="flex items-center gap-2">
                   <addon.icon
