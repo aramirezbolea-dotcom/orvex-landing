@@ -20,7 +20,6 @@ import {
   Code,
   Lock,
   CalendarClock,
-  PenLine,
   Database,
   ChevronDown,
 } from "lucide-react";
@@ -296,12 +295,6 @@ const addOns = [
     title: "Ficha de Google y SEO local",
     price: SEO_FOLLOWUP_PRICE,
     desc: "Cada mes cuido tu ficha de Google (datos, horario y fotos), te ayudo a conseguir y responder reseñas, reviso cómo te encuentra Google y corrijo lo que falle en tu web. Te mando un resumen sencillo. Sin garantizar posiciones.",
-  },
-  {
-    icon: PenLine,
-    title: "Redacción de textos",
-    price: "Desde 40€",
-    desc: "Los textos son todo lo que se lee en tu web: la presentación de tu negocio, tus servicios, el «quiénes somos»… Si no los tienes, los escribo yo. Me cuentas tu negocio en una llamada y te devuelvo los textos listos para publicar, para hasta 5 páginas o secciones. Tú los lees y puedes pedir cambios una vez. Si tu web es más grande, te lo presupuesto antes.",
   },
 ];
 
