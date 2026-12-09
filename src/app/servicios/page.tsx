@@ -159,7 +159,7 @@ const plans = [
     colorLight: "bg-rose-50 text-rose-700 border-rose-200",
     tagline: "Desarrollo a medida sin límites",
     description:
-      "Portal web o aplicación completamente a medida. Desarrollo complejo con funcionalidades específicas para tu negocio: portales de clientes, dashboards, automatizaciones y APIs propias.",
+      "Portal web o aplicación completamente a medida. Desarrollo complejo con funcionalidades específicas para tu negocio: portales de clientes, dashboards y APIs propias.",
     includes: [
       { text: "Desarrollo 100% a medida", included: true },
       { text: "Diseño UX/UI adaptado a tu proyecto", included: true },
@@ -173,7 +173,6 @@ const plans = [
       { text: "Tienda online (productos ilimitados)", included: true },
       { text: "Pasarelas de pago múltiples", included: true },
       { text: "Integraciones a medida (API)", included: true },
-      { text: "Automatizaciones de negocio", included: true },
       { text: "Soporte directo por teléfono y WhatsApp (respuesta en menos de 24 h)", included: true },
     ],
         automations: [
@@ -246,8 +245,8 @@ const allFeatures = [
   {
     icon: Headphones,
     title: "Soporte",
-    desc: "Hablas directamente conmigo por email, WhatsApp o teléfono. Respondo en menos de 24 horas laborables.",
-    more: "Si tienes una duda o algo no funciona, me escribes o me llamas a mí directamente. Te contesto en menos de 24 horas laborables.",
+    desc: "Hablas directamente conmigo por email o WhatsApp (y por teléfono en Premium y Custom). Respondo en menos de 24 horas laborables.",
+    more: "Si tienes una duda o algo no funciona, me escribes a mí directamente por email o WhatsApp, y en Premium y Custom también me puedes llamar. Te contesto en menos de 24 horas laborables.",
   },
   {
     icon: RefreshCw,

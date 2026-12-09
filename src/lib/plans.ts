@@ -1,5 +1,5 @@
 export const PLANS = {
-  STARTER: { name: "Starter", price: 120, monthly: 29 },
+  STARTER: { name: "Starter", price: 130, monthly: 29 },
   PROFESSIONAL: { name: "Professional", price: 200, monthly: 39 },
   PREMIUM: { name: "Premium", price: 350, monthly: 59 },
   CUSTOM: { name: "Custom", price: 800, monthly: 89 },
