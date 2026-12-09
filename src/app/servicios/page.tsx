@@ -66,7 +66,7 @@ const plans = [
       { text: "Soporte por email y WhatsApp", included: true },
       { text: "Blog", included: false },
       { text: "Múltiples páginas", included: false },
-      { text: "Sistema de reservas (extra desde 60€)", included: false },
+      { text: "Sistema de reservas (extra desde 50€)", included: false },
       { text: "Tienda online", included: false },
     ],
     automations: [] as string[],
@@ -280,13 +280,13 @@ const addOns = [
   {
     icon: CalendarClock,
     title: "Sistema de reservas",
-    price: "Desde 60€",
+    price: "Desde 50€",
     desc: "Tus clientes eligen día y hora desde la web y te llega un aviso con la cita. Es para el plan Starter: desde el plan Professional ya viene incluido.",
   },
   {
     icon: Database,
     title: "Migración de tu web antigua",
-    price: "Desde 60€",
+    price: "Desde 50€",
     desc: "Si ya tienes web, recojo yo los textos y las fotos de la antigua, los coloco en la nueva y redirijo las direcciones viejas para no perder las visitas que llegan desde Google.",
   },
   {

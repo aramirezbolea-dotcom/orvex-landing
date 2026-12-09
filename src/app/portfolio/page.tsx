@@ -16,7 +16,7 @@ const projects = [
     plan: "STARTER",
     title: "Lindero — Landing de un estudio de reformas",
     description:
-      "Landing de una sola página para un estudio de reformas en Madrid, con cinco secciones: portada con cifras, servicios con precios, obras, cómo trabajan y contacto con formulario, mapa y botón de WhatsApp. El sistema de reservas se puede añadir como extra, desde 60€.",
+      "Landing de una sola página para un estudio de reformas en Madrid, con cinco secciones: portada con cifras, servicios con precios, obras, cómo trabajan y contacto con formulario, mapa y botón de WhatsApp. El sistema de reservas se puede añadir como extra, desde 50€.",
     url: "https://vexel500.netlify.app",
     tags: ["Landing page", "Responsive", "WhatsApp y mapa", "Reservas como extra"],
   },
