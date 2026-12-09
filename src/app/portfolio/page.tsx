@@ -52,7 +52,7 @@ const projects = [
     plan: "PROFESSIONAL",
     title: "Mecha — Web de una peluquería con reserva online",
     description:
-      "Web de varias páginas para una peluquería y barbería: servicios con precios, galería, equipo, blog y reserva online incluida. El cliente elige servicio, profesional, día y hora, y recibe un recordatorio por WhatsApp.",
+      "Web de varias páginas para una peluquería y barbería: servicios con precios, galería, equipo, blog y reserva online incluida. El cliente elige servicio, profesional, día y hora.",
     url: "https://vexel-belleza800.netlify.app",
     tags: ["Multipágina", "Reserva online", "Equipo y galería", "Blog", "SEO"],
   },
