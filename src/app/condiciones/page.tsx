@@ -25,7 +25,7 @@ export default function Condiciones() {
       <div className="mx-auto max-w-3xl px-4 space-y-8 text-gray-700 leading-relaxed">
         <div>
           <h1 className="text-3xl font-bold text-dark sm:text-4xl">Condiciones del servicio</h1>
-          <p className="mt-2 text-sm text-gray-500">Última actualización: septiembre de 2026</p>
+          <p className="mt-2 text-sm text-gray-500">Última actualización: diciembre de 2026</p>
           <p className="mt-4">
             Aquí está todo lo que acordamos cuando hago tu web. Cada propuesta concreta (precio,
             plazo y contenido) te la envío por escrito y la aceptas online antes de empezar.
