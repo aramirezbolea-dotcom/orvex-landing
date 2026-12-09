@@ -1,6 +1,4 @@
 import Link from "next/link";
-import { getLaunchOffer, spotsLeftText } from "@/lib/launch-offer";
-import { LAUNCH_OFFER } from "@/lib/plans";
 import { REVISION_ROUNDS } from "@/lib/terms";
 import { WHATSAPP_URL } from "@/lib/contact";
 import WhatsAppIcon from "@/components/whatsapp-icon";
@@ -25,34 +23,13 @@ const steps = [
   },
 ];
 
-export default async function Home() {
-  const offer = await getLaunchOffer();
-
+export default function Home() {
   return (
     <>
       {/* Hero */}
       <section className="relative overflow-hidden bg-gradient-to-br from-primary/5 via-white to-accent/5">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-20 sm:py-28 lg:grid-cols-[minmax(0,1fr)_minmax(0,32rem)] lg:gap-14 lg:py-32">
           <div className="max-w-3xl">
-            {offer.active && (
-              <Link
-                href="/servicios"
-                className="mb-6 inline-flex max-w-full items-center gap-3 rounded-full border border-primary/20 bg-white py-2 pl-2 pr-4 text-sm font-medium leading-tight text-dark shadow-sm hover:border-primary transition-colors"
-              >
-                <span className="inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-full bg-primary px-3 py-1.5 text-xs font-bold leading-none text-white">
-                  Hasta -{LAUNCH_OFFER.percent}%
-                </span>
-                <span className="min-w-0">
-                  Oferta de lanzamiento
-                  {offer.spotsLeft !== null ? (
-                    <span> · {spotsLeftText(offer)}</span>
-                  ) : (
-                    <span className="hidden sm:inline"> {spotsLeftText(offer)}</span>
-                  )}
-                </span>
-                <span aria-hidden="true" className="shrink-0">→</span>
-              </Link>
-            )}
             <p className="text-sm font-semibold tracking-widest text-primary uppercase">
               Diseño web para negocios en Madrid y toda España
             </p>

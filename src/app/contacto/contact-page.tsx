@@ -6,14 +6,13 @@ import Link from "next/link";
 import WhatsAppIcon from "@/components/whatsapp-icon";
 import { PHONE_DISPLAY, PHONE_TEL, WHATSAPP_URL } from "@/lib/contact";
 import { PLANS, euros, type PlanKey } from "@/lib/plans";
-import { currentPrice, type LaunchOffer } from "@/lib/launch-offer";
 
 const LANDING_ENDPOINT =
   "https://webs-e3yr.vercel.app/api/public/landing-request";
 
 type PlanValue = PlanKey | "UNKNOWN";
 
-export default function ContactPage({ offer }: { offer: LaunchOffer }) {
+export default function ContactPage() {
   return (
     <section className="bg-gradient-to-b from-gray-50 to-white py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-4">
@@ -152,8 +151,8 @@ export default function ContactPage({ offer }: { offer: LaunchOffer }) {
           </div>
 
           {/* Form */}
-          <Suspense fallback={<ContactForm initialPlan="UNKNOWN" offer={offer} />}>
-            <ContactFormFromQuery offer={offer} />
+          <Suspense fallback={<ContactForm initialPlan="UNKNOWN" />}>
+            <ContactFormFromQuery />
           </Suspense>
         </div>
       </div>
@@ -165,12 +164,12 @@ function isPlanValue(value: string | null): value is PlanValue {
   return value === "UNKNOWN" || (value !== null && Object.keys(PLANS).includes(value));
 }
 
-function ContactFormFromQuery({ offer }: { offer: LaunchOffer }) {
+function ContactFormFromQuery() {
   const plan = useSearchParams().get("plan");
-  return <ContactForm initialPlan={isPlanValue(plan) ? plan : "UNKNOWN"} offer={offer} />;
+  return <ContactForm initialPlan={isPlanValue(plan) ? plan : "UNKNOWN"} />;
 }
 
-function ContactForm({ initialPlan, offer }: { initialPlan: PlanValue; offer: LaunchOffer }) {
+function ContactForm({ initialPlan }: { initialPlan: PlanValue }) {
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState("");
@@ -382,9 +381,7 @@ function ContactForm({ initialPlan, offer }: { initialPlan: PlanValue; offer: La
               <option value="UNKNOWN">No lo tengo claro</option>
               {(Object.keys(PLANS) as PlanKey[]).map((key) => (
                 <option key={key} value={key}>
-                  {offer.active
-                    ? `${PLANS[key].name} — ${euros(currentPrice(PLANS[key], offer))} (antes ${euros(PLANS[key].price)})`
-                    : `${PLANS[key].name} — ${euros(PLANS[key].price)}`}
+                  {`${PLANS[key].name} — ${euros(PLANS[key].price)}`}
                 </option>
               ))}
             </select>

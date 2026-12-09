@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PLANS, euros } from "@/lib/plans";
-import { currentPrice, getLaunchOffer } from "@/lib/launch-offer";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
@@ -17,7 +16,7 @@ const projects = [
     plan: "STARTER",
     title: "Lindero — Landing de un estudio de reformas",
     description:
-      "Landing de una sola página para un estudio de reformas en Madrid, con cinco secciones: portada con cifras, servicios con precios, obras, cómo trabajan y contacto con formulario, mapa y botón de WhatsApp. El sistema de reservas se puede añadir como extra, desde 200€.",
+      "Landing de una sola página para un estudio de reformas en Madrid, con cinco secciones: portada con cifras, servicios con precios, obras, cómo trabajan y contacto con formulario, mapa y botón de WhatsApp. El sistema de reservas se puede añadir como extra, desde 60€.",
     url: "https://vexel500.netlify.app",
     tags: ["Landing page", "Responsive", "WhatsApp y mapa", "Reservas como extra"],
   },
@@ -95,9 +94,7 @@ const sections = [
   },
 ] as const;
 
-export default async function Portfolio() {
-  const offer = await getLaunchOffer();
-
+export default function Portfolio() {
   return (
     <>
       <section className="bg-gradient-to-b from-gray-light to-white py-20 sm:py-28">
@@ -133,14 +130,8 @@ export default async function Portfolio() {
                       {PLANS[project.plan].name}
                     </span>
                     <span className="text-sm text-dark">
-                      {offer.active && (
-                        <s className="mr-1.5 text-gray-400">
-                          <span className="sr-only">Antes </span>
-                          {euros(PLANS[project.plan].price)}
-                        </s>
-                      )}
                       <span className="font-semibold">
-                        {euros(currentPrice(PLANS[project.plan], offer))}
+                        {euros(PLANS[project.plan].price)}
                       </span>
                     </span>
                   </div>

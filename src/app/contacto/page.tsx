@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import ContactPage from "./contact-page";
-import { getLaunchOffer } from "@/lib/launch-offer";
 import { pageMetadata } from "@/lib/site";
 
 export const metadata: Metadata = pageMetadata({
@@ -10,7 +9,6 @@ export const metadata: Metadata = pageMetadata({
   path: "/contacto",
 });
 
-export default async function Contacto() {
-  const offer = await getLaunchOffer();
-  return <ContactPage offer={offer} />;
+export default function Contacto() {
+  return <ContactPage />;
 }
