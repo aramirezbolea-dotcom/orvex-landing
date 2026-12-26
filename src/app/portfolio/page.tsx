@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PLANS, euros } from "@/lib/plans";
+import { PLANS, PAINTERS_PRICE, euros } from "@/lib/plans";
 import { pageMetadata } from "@/lib/site";
 import FeeNote from "@/components/fee-note";
 
@@ -69,6 +69,7 @@ const projects = [
   {
     sector: "pintores",
     plan: "STARTER",
+    price: PAINTERS_PRICE,
     title: "Pinturas Ejemplo Madrid — Landing de pintores",
     description:
       "Landing de una sola página para pintores de viviendas. En la portada, el visitante elige un color y ve cómo se pinta la pared; ese color va incluido en su mensaje de WhatsApp. También tiene servicios, fotos de antes y después para comparar, zonas de trabajo, opiniones y contacto.",
@@ -127,7 +128,7 @@ export default function Portfolio() {
               estarán aquí las webs de mis primeros clientes.
             </p>
             <p className="mx-auto mt-4 max-w-2xl text-sm text-gray-600">
-              El primer mes de cuota es gratis. <FeeNote />
+              <FeeNote /> El primer mes es gratis.
             </p>
           </div>
 
@@ -150,9 +151,9 @@ export default function Portfolio() {
                     <span className="text-sm text-dark">
                       <span className="font-semibold">
                         {project.plan === "CUSTOM" && <span className="mr-1 font-normal text-gray-500">desde</span>}
-                        {euros(PLANS[project.plan].price)}
+                        {euros("price" in project ? project.price : PLANS[project.plan].price)}
                       </span>
-                      <span className="text-gray-500"> + {euros(PLANS[project.plan].monthly)}/mes</span>
+                      <span className="text-gray-500"> + {euros(PLANS[project.plan].monthly)}/mes opcional</span>
                     </span>
                   </div>
                   <a
