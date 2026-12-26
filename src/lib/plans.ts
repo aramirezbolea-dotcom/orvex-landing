@@ -7,6 +7,9 @@ export const PLANS = {
 
 export type PlanKey = keyof typeof PLANS;
 
+// The painters' web is sold for less than the rest of the Starter plan.
+export const PAINTERS_PRICE = 130;
+
 // Manual grouping: toLocaleString("es-ES") skips the separator on 4-digit numbers.
 export function euros(amount: number) {
   return `${amount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".")}€`;

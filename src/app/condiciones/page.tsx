@@ -9,6 +9,7 @@ import {
   NOT_SMALL_CHANGES,
   REVISION_ROUNDS,
   SMALL_CHANGE_EXAMPLES,
+  WITHOUT_FEE,
 } from "@/lib/terms";
 
 export const metadata: Metadata = pageMetadata({
@@ -69,7 +70,7 @@ export default function Condiciones() {
               cuando ya la has visto terminada.
             </li>
             <li>
-              Si tu plan lleva mantenimiento, <strong>el primer mes es gratis</strong>. La primera
+              Si contratas el mantenimiento, <strong>el primer mes es gratis</strong>. La primera
               cuota se cobra {FREE_MAINTENANCE_DAYS} días después de pagar la web, en la misma
               tarjeta, y a partir de ahí cada mes (ver los puntos 9 y 10).
             </li>
@@ -139,9 +140,12 @@ export default function Condiciones() {
         </div>
 
         <div id="mantenimiento" className="space-y-3 scroll-mt-24">
-          <h2 className="text-xl font-semibold text-dark">9. Mantenimiento mensual</h2>
+          <h2 className="text-xl font-semibold text-dark">9. Mantenimiento mensual (opcional)</h2>
           <p>
-            El mantenimiento empieza cuando pagas la web y el primer mes es gratis. La primera
+            <strong>El mantenimiento es opcional.</strong> {WITHOUT_FEE}
+          </p>
+          <p>
+            Si lo contratas, empieza cuando pagas la web y el primer mes es gratis. La primera
             cuota se cobra {FREE_MAINTENANCE_DAYS} días después, en la misma tarjeta con la que
             pagaste la web, y después cada mes de forma automática. Incluye:
           </p>

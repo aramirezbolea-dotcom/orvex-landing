@@ -5,6 +5,10 @@ export const REVISION_ROUNDS = 2;
 // reads, so they say exactly what counts and what doesn't.
 export const MONTHLY_CHANGES = 3;
 
+// Maintenance is optional. This is what a client gets without it.
+export const WITHOUT_FEE =
+  "Sin cuota pagas solo la web: te entrego sus archivos y te ayudo a publicarla en otro alojamiento.";
+
 // The first month of maintenance is free: the first monthly fee is charged
 // this many days after the web is paid. Same value as the admin platform.
 export const FREE_MAINTENANCE_DAYS = 30;

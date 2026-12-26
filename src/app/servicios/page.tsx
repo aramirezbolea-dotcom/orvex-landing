@@ -33,7 +33,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const from = euros(PLANS.STARTER.price);
   return pageMetadata({
     title: "Planes y precios de diseño web para negocios",
-    description: `Planes de diseño web desde ${from}. Landing pages, webs multipágina, tiendas online y desarrollo a medida, con hosting, SSL y mantenimiento incluidos.`,
+    description: `Planes de diseño web desde ${from}. Landing pages, webs multipágina, tiendas online y desarrollo a medida, con certificado SSL incluido y mantenimiento mensual opcional.`,
     path: "/servicios",
   });
 }
@@ -60,7 +60,7 @@ const plans = [
       { text: "Botón de WhatsApp para que te escriban", included: true },
       { text: "Integración Google Maps", included: true },
       { text: "SEO básico (meta tags, sitemap)", included: true },
-      { text: "Hosting incluido", included: true },
+      { text: "Hosting (con la cuota mensual)", included: true },
       { text: "Certificado SSL", included: true },
       { text: "Estadísticas de visitas sin cookies", included: true },
       { text: "Soporte por email y WhatsApp", included: true },
@@ -88,7 +88,7 @@ const plans = [
       { text: "Diseño adaptado a tu marca y responsive", included: true },
       { text: "Blog integrado con CMS", included: true },
       { text: "SEO avanzado (keywords, schema, velocidad)", included: true },
-      { text: "Hosting incluido", included: true },
+      { text: "Hosting (con la cuota mensual)", included: true },
       { text: "Certificado SSL", included: true },
       { text: "Estadísticas sin cookies + Google Search Console", included: true },
       { text: "Formularios avanzados", included: true },
@@ -127,7 +127,7 @@ const plans = [
       { text: "Diseño premium adaptado a tu marca", included: true },
       { text: "Blog integrado con CMS", included: true },
       { text: "SEO avanzado + Google Search Console", included: true },
-      { text: "Hosting incluido", included: true },
+      { text: "Hosting (con la cuota mensual)", included: true },
       { text: "Certificado SSL", included: true },
       { text: "Estadísticas de visitas y contactos sin cookies", included: true },
       { text: "Sistema de reservas online", included: true },
@@ -165,7 +165,7 @@ const plans = [
       { text: "Diseño UX/UI adaptado a tu proyecto", included: true },
       { text: "Blog / CMS avanzado", included: true },
       { text: "SEO completo + estrategia", included: true },
-      { text: "Hosting incluido", included: true },
+      { text: "Hosting (con la cuota mensual)", included: true },
       { text: "Certificado SSL", included: true },
       { text: "Estadísticas a medida sin cookies", included: true },
       { text: "Portal de clientes", included: true },
@@ -227,7 +227,7 @@ const allFeatures = [
   {
     icon: Server,
     title: "Hosting",
-    desc: "Hosting incluido en todos los planes. No tienes que preocuparte de nada.",
+    desc: "Incluido con la cuota mensual en todos los planes. No tienes que preocuparte de nada.",
     more: "Es el lugar donde vive tu web para que cualquiera pueda abrirla a cualquier hora. Yo me ocupo de contratarlo y de que esté siempre funcionando.",
   },
   {
@@ -251,7 +251,7 @@ const allFeatures = [
   {
     icon: RefreshCw,
     title: "Mantenimiento",
-    desc: `Actualizaciones de seguridad y hasta ${MONTHLY_CHANGES} cambios pequeños al mes (un horario, un precio, una foto…) incluidos en la cuota.`,
+    desc: `Opcional. Actualizaciones de seguridad y hasta ${MONTHLY_CHANGES} cambios pequeños al mes (un horario, un precio, una foto…) incluidos en la cuota.`,
     more: "Me encargo de que tu web siga segura y funcionando, y de hacerte los cambios pequeños del día a día. Si necesitas algo más grande, te digo antes cuánto cuesta.",
   },
   {
@@ -293,7 +293,7 @@ const addOns = [
     icon: Search,
     title: "Ficha de Google y SEO local",
     price: SEO_FOLLOWUP_PRICE,
-    desc: "Cada mes cuido tu ficha de Google (datos, horario y fotos), te ayudo a conseguir y responder reseñas, reviso cómo te encuentra Google y corrijo lo que falle en tu web. Te mando un resumen sencillo. Se suma a la cuota de mantenimiento. Sin garantizar posiciones.",
+    desc: "Cada mes cuido tu ficha de Google (datos, horario y fotos), te ayudo a conseguir y responder reseñas, reviso cómo te encuentra Google y corrijo lo que falle en tu web. Te mando un resumen sencillo. Se paga aparte, tengas o no la cuota de mantenimiento. Sin garantizar posiciones.",
   },
 ];
 
@@ -347,8 +347,8 @@ export default function Servicios() {
               Una solución para cada negocio
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-gray-600">
-              Todos los planes incluyen hosting, certificado SSL y
-              mantenimiento mensual, con el primer mes gratis. Sin sorpresas.
+              El mantenimiento mensual es opcional en todos los planes. Si lo quieres, incluye
+              el hosting y el primer mes es gratis. Sin sorpresas.
             </p>
           </div>
 
@@ -387,10 +387,10 @@ export default function Servicios() {
                     <span className="text-sm opacity-70">único</span>
                   </div>
                   <div className="text-sm opacity-80 mt-1">
-                    + {plan.monthly}€/mes mantenimiento (primer mes gratis)
+                    + {plan.monthly}€/mes de mantenimiento, opcional (primer mes gratis)
                   </div>
                   <div className="text-xs opacity-70">
-                    Incluye hasta {MONTHLY_CHANGES} cambios pequeños al mes
+                    Con la cuota, hasta {MONTHLY_CHANGES} cambios pequeños al mes
                   </div>
                 </div>
 

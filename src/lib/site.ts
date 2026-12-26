@@ -7,7 +7,7 @@ export const SITE_NAME = "Vexel";
 
 export const SITE_TITLE = "Diseño web para negocios en Madrid y toda España | Vexel";
 export const SITE_DESCRIPTION =
-  "Diseño web para negocios y autónomos, sin intermediarios: landing pages, webs multipágina, tiendas online y desarrollo a medida. Boceto gratis, pagas al final y mantenimiento incluido.";
+  "Diseño web para negocios y autónomos, sin intermediarios: landing pages, webs multipágina, tiendas online y desarrollo a medida. Boceto gratis, pagas al final y mantenimiento opcional.";
 
 type PageSeo = {
   title: string;

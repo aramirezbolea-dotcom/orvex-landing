@@ -5,7 +5,7 @@ import { WHATSAPP_URL } from "@/lib/contact";
 import WhatsAppIcon from "@/components/whatsapp-icon";
 import HeroVideo from "@/components/hero-video";
 import FeeNote from "@/components/fee-note";
-import { PLANS, euros, type PlanKey } from "@/lib/plans";
+import { PLANS, PAINTERS_PRICE, euros, type PlanKey } from "@/lib/plans";
 
 const examples = [
   {
@@ -13,18 +13,21 @@ const examples = [
     name: "Lindero",
     url: "https://vexel500.netlify.app",
     image: "/ejemplos/lindero.webp",
+    price: PLANS.STARTER.price,
   },
   {
     sector: "Peluquería y barbería",
     name: "Flequi",
     url: "https://magenta-yeot-bfb472.netlify.app",
     image: "/ejemplos/flequi.webp",
+    price: PLANS.STARTER.price,
   },
   {
     sector: "Pintores",
     name: "Pinturas Ejemplo Madrid",
     url: "https://vexel-pintores.netlify.app",
     image: "/ejemplos/pintores.webp",
+    price: PAINTERS_PRICE,
   },
 ];
 
@@ -63,7 +66,7 @@ const steps = [
   },
   {
     title: "Pagas al final y la publico",
-    desc: "Solo pagas cuando la web está terminada. Entonces la publico en tu dominio y me encargo del mantenimiento.",
+    desc: "Solo pagas cuando la web está terminada. Entonces la publico en tu dominio y, si quieres, me encargo del mantenimiento.",
   },
 ];
 
@@ -138,6 +141,10 @@ export default function Home() {
                     {example.sector}
                   </p>
                   <h3 className="mt-1 text-lg font-bold text-dark">{example.name}</h3>
+                  <p className="mt-1 text-sm text-gray-500">
+                    <span className="font-semibold text-dark">{euros(example.price)}</span> +{" "}
+                    {euros(PLANS.STARTER.monthly)}/mes opcional
+                  </p>
                   <p className="mt-2 text-sm font-medium text-primary group-hover:text-primary-dark">
                     Ver en vivo →
                   </p>
@@ -159,8 +166,8 @@ export default function Home() {
           <div className="text-center">
             <h2 className="text-3xl font-bold text-dark sm:text-4xl">Planes y precios</h2>
             <p className="mx-auto mt-4 max-w-2xl text-gray-600">
-              La web se paga una vez, al entregarla. Después hay una cuota al mes, con el primer
-              mes gratis.
+              La web se paga una vez, al entregarla. La cuota mensual es opcional y, si la
+              quieres, el primer mes es gratis.
             </p>
           </div>
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -171,7 +178,7 @@ export default function Home() {
                   {key === "CUSTOM" && <span className="mr-1 text-base font-semibold text-gray-500">desde</span>}
                   {euros(PLANS[key].price)}
                 </p>
-                <p className="mt-1 text-sm text-gray-500">+ {euros(PLANS[key].monthly)}/mes</p>
+                <p className="mt-1 text-sm text-gray-500">+ {euros(PLANS[key].monthly)}/mes opcional</p>
                 <ul className="mt-5 space-y-2 text-sm text-gray-600">
                   {points.map((point) => (
                     <li key={point} className="flex gap-2">
@@ -243,8 +250,8 @@ export default function Home() {
                     d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"
                   />
                 ),
-                title: "Mantenimiento incluido",
-                desc: `Me encargo de todo: hosting, actualizaciones, seguridad y hasta ${MONTHLY_CHANGES} cambios pequeños al mes.`,
+                title: "Mantenimiento opcional",
+                desc: `Si lo quieres, me encargo de todo: hosting, actualizaciones, seguridad y hasta ${MONTHLY_CHANGES} cambios pequeños al mes.`,
               },
             ].map((item) => (
               <div
