@@ -66,6 +66,15 @@ const projects = [
     tags: ["Diseño premium", "Tienda online", "Blog"],
   },
   {
+    sector: "pintores",
+    plan: "STARTER",
+    title: "Pinturas Ejemplo Madrid — Landing de pintores",
+    description:
+      "Landing de una sola página para pintores de viviendas. En la portada, el visitante elige un color y ve cómo se pinta la pared; ese color va incluido en su mensaje de WhatsApp. También tiene servicios, fotos de antes y después para comparar, zonas de trabajo, opiniones y contacto.",
+    url: "https://vexel-pintores.netlify.app",
+    tags: ["Landing page", "Responsive", "Prueba de colores", "Antes y después", "WhatsApp"],
+  },
+  {
     sector: "otros",
     plan: "CUSTOM",
     title: "Aether — Plataforma de gestión empresarial",
@@ -86,6 +95,11 @@ const sections = [
     id: "belleza",
     title: "Peluquerías y belleza",
     text: "Webs para peluquerías, barberías y centros de estética, con carta de precios y cita por WhatsApp o reserva online.",
+  },
+  {
+    id: "pintores",
+    title: "Pintores",
+    text: "Webs para pintores de viviendas y fachadas, pensadas para que el cliente pida presupuesto por WhatsApp.",
   },
   {
     id: "otros",
