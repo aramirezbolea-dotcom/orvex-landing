@@ -5,7 +5,7 @@ import { WHATSAPP_URL } from "@/lib/contact";
 import WhatsAppIcon from "@/components/whatsapp-icon";
 import HeroVideo from "@/components/hero-video";
 import FeeNote from "@/components/fee-note";
-import { PLANS, euros } from "@/lib/plans";
+import { PLANS, euros, type PlanKey } from "@/lib/plans";
 
 const examples = [
   {
@@ -25,6 +25,26 @@ const examples = [
     name: "Pinturas Ejemplo Madrid",
     url: "https://vexel-pintores.netlify.app",
     image: "/ejemplos/pintores.webp",
+  },
+];
+
+// Resumen de cada plan. El detalle está en /servicios: si cambia allí, cambiarlo aquí.
+const planSummaries: { key: PlanKey; points: string[] }[] = [
+  {
+    key: "STARTER",
+    points: ["Web de una página, hasta 5 secciones", "Botón de WhatsApp y formulario", "Mapa de Google y SEO básico"],
+  },
+  {
+    key: "PROFESSIONAL",
+    points: ["Hasta 10 páginas", "Reservas online incluidas", "Blog y SEO avanzado"],
+  },
+  {
+    key: "PREMIUM",
+    points: ["Lo de Professional, con páginas ilimitadas", "Tienda online de hasta 50 productos", "Pago con tarjeta en tu web"],
+  },
+  {
+    key: "CUSTOM",
+    points: ["Desarrollo 100% a medida", "Portal de clientes y panel de gestión", "Integración con tus herramientas"],
   },
 ];
 
@@ -73,7 +93,7 @@ export default function Home() {
                 Ver ejemplos
               </Link>
               <Link
-                href="/servicios"
+                href="#planes"
                 className="rounded-xl border-2 border-gray-200 px-8 py-4 text-center font-semibold text-dark hover:border-primary hover:text-primary transition-colors"
               >
                 Ver planes y precios
@@ -125,16 +145,7 @@ export default function Home() {
               </a>
             ))}
           </div>
-          <div className="mx-auto mt-8 max-w-3xl rounded-2xl border border-gray-200 bg-white p-6 text-center">
-            <p className="text-xl font-bold text-dark">
-              {euros(PLANS.STARTER.price)} por la web + {euros(PLANS.STARTER.monthly)}/mes, con el
-              primer mes gratis
-            </p>
-            <p className="mt-2 text-sm leading-relaxed text-gray-600">
-              <FeeNote />
-            </p>
-          </div>
-          <p className="mt-6 text-center">
+          <p className="mt-8 text-center">
             <Link href="/portfolio" className="font-semibold text-primary hover:text-primary-dark">
               Ver todos los ejemplos →
             </Link>
@@ -142,8 +153,52 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Resumen de planes */}
+      <section id="planes" className="scroll-mt-20 bg-white py-16 sm:py-20">
+        <div className="mx-auto max-w-6xl px-4">
+          <div className="text-center">
+            <h2 className="text-3xl font-bold text-dark sm:text-4xl">Planes y precios</h2>
+            <p className="mx-auto mt-4 max-w-2xl text-gray-600">
+              La web se paga una vez, al entregarla. Después hay una cuota al mes, con el primer
+              mes gratis.
+            </p>
+          </div>
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {planSummaries.map(({ key, points }) => (
+              <div key={key} className="rounded-2xl border border-gray-200 p-6">
+                <h3 className="text-lg font-bold text-dark">{PLANS[key].name}</h3>
+                <p className="mt-3 text-3xl font-extrabold text-dark">
+                  {key === "CUSTOM" && <span className="mr-1 text-base font-semibold text-gray-500">desde</span>}
+                  {euros(PLANS[key].price)}
+                </p>
+                <p className="mt-1 text-sm text-gray-500">+ {euros(PLANS[key].monthly)}/mes</p>
+                <ul className="mt-5 space-y-2 text-sm text-gray-600">
+                  {points.map((point) => (
+                    <li key={point} className="flex gap-2">
+                      <span aria-hidden="true" className="text-primary">✓</span>
+                      {point}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-gray-600">
+            <FeeNote />
+          </p>
+          <p className="mt-8 text-center">
+            <Link
+              href="/servicios"
+              className="inline-block rounded-xl bg-primary px-8 py-4 font-semibold text-white hover:bg-primary-dark transition-colors"
+            >
+              Ver detalles de los planes
+            </Link>
+          </p>
+        </div>
+      </section>
+
       {/* Qué es Vexel */}
-      <section className="bg-white py-20 sm:py-28">
+      <section className="border-t border-gray-100 bg-white py-20 sm:py-28">
         <div className="mx-auto max-w-6xl px-4">
           <div className="text-center">
             <h2 className="text-3xl font-bold text-dark sm:text-4xl">
