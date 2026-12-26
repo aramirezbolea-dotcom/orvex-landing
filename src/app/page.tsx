@@ -1,8 +1,32 @@
+import Image from "next/image";
 import Link from "next/link";
 import { MONTHLY_CHANGES, REVISION_ROUNDS } from "@/lib/terms";
 import { WHATSAPP_URL } from "@/lib/contact";
 import WhatsAppIcon from "@/components/whatsapp-icon";
 import HeroVideo from "@/components/hero-video";
+import FeeNote from "@/components/fee-note";
+import { PLANS, euros } from "@/lib/plans";
+
+const examples = [
+  {
+    sector: "Reformas",
+    name: "Lindero",
+    url: "https://vexel500.netlify.app",
+    image: "/ejemplos/lindero.webp",
+  },
+  {
+    sector: "Peluquería y barbería",
+    name: "Flequi",
+    url: "https://magenta-yeot-bfb472.netlify.app",
+    image: "/ejemplos/flequi.webp",
+  },
+  {
+    sector: "Pintores",
+    name: "Pinturas Ejemplo Madrid",
+    url: "https://vexel-pintores.netlify.app",
+    image: "/ejemplos/pintores.webp",
+  },
+];
 
 const steps = [
   {
@@ -31,29 +55,28 @@ export default function Home() {
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-20 sm:py-28 lg:grid-cols-[minmax(0,1fr)_minmax(0,32rem)] lg:gap-14 lg:py-32">
           <div className="max-w-3xl">
             <p className="text-sm font-semibold tracking-widest text-primary uppercase">
-              Diseño web para negocios en Madrid y toda España
+              Diseño web · Trabajo en toda España
             </p>
-            <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-dark sm:text-5xl lg:text-5xl xl:text-6xl">
-              Tu web profesional,{" "}
-              <span className="text-primary">sin complicaciones</span>
+            <h1 className="mt-4 text-4xl font-extrabold tracking-tight text-dark sm:text-5xl">
+              Webs para pequeños negocios{" "}
+              <span className="whitespace-nowrap text-primary">en Madrid</span>
             </h1>
             <p className="mt-6 text-lg leading-relaxed text-gray-600 sm:text-xl">
-              Diseño y desarrollo tu web con tecnología moderna, desde una
-              landing page hasta una tienda online, con mantenimiento incluido.
-              Y hablas siempre directamente conmigo.
+              Enseña tus trabajos y deja que tus clientes te escriban por
+              WhatsApp.
             </p>
             <div className="mt-10 flex flex-col gap-4 sm:flex-row">
               <Link
-                href="/servicios"
+                href="/portfolio"
                 className="rounded-xl bg-primary px-8 py-4 text-center font-semibold text-white shadow-lg shadow-primary/25 hover:bg-primary-dark transition-all hover:shadow-xl hover:shadow-primary/30"
               >
-                Ver planes y precios
+                Ver ejemplos
               </Link>
               <Link
-                href="/contacto"
+                href="/servicios"
                 className="rounded-xl border-2 border-gray-200 px-8 py-4 text-center font-semibold text-dark hover:border-primary hover:text-primary transition-colors"
               >
-                Contactar
+                Ver planes y precios
               </Link>
             </div>
           </div>
@@ -61,6 +84,62 @@ export default function Home() {
         </div>
         <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-primary/5 blur-3xl" />
         <div className="absolute -bottom-32 -left-32 h-96 w-96 rounded-full bg-accent/5 blur-3xl" />
+      </section>
+
+      {/* Ejemplos */}
+      <section className="bg-gray-light py-16 sm:py-20">
+        <div className="mx-auto max-w-6xl px-4">
+          <div className="text-center">
+            <h2 className="text-3xl font-bold text-dark sm:text-4xl">Webs de ejemplo</h2>
+            <p className="mx-auto mt-4 max-w-2xl text-gray-600">
+              Negocios inventados, webs que puedes abrir y probar. Las tres son del plan{" "}
+              {PLANS.STARTER.name}.
+            </p>
+          </div>
+          <div className="mt-10 grid gap-6 lg:grid-cols-3">
+            {examples.map((example) => (
+              <a
+                key={example.url}
+                href={example.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group overflow-hidden rounded-2xl border border-gray-200 bg-white transition-shadow hover:shadow-xl"
+              >
+                <Image
+                  src={example.image}
+                  alt={`Portada de la web de ejemplo ${example.name}`}
+                  width={800}
+                  height={500}
+                  sizes="(min-width: 1024px) 360px, 100vw"
+                  className="h-auto w-full border-b border-gray-100"
+                />
+                <div className="p-5">
+                  <p className="text-xs font-semibold tracking-widest text-primary uppercase">
+                    {example.sector}
+                  </p>
+                  <h3 className="mt-1 text-lg font-bold text-dark">{example.name}</h3>
+                  <p className="mt-2 text-sm font-medium text-primary group-hover:text-primary-dark">
+                    Ver en vivo →
+                  </p>
+                </div>
+              </a>
+            ))}
+          </div>
+          <div className="mx-auto mt-8 max-w-3xl rounded-2xl border border-gray-200 bg-white p-6 text-center">
+            <p className="text-xl font-bold text-dark">
+              {euros(PLANS.STARTER.price)} por la web + {euros(PLANS.STARTER.monthly)}/mes, con el
+              primer mes gratis
+            </p>
+            <p className="mt-2 text-sm leading-relaxed text-gray-600">
+              <FeeNote />
+            </p>
+          </div>
+          <p className="mt-6 text-center">
+            <Link href="/portfolio" className="font-semibold text-primary hover:text-primary-dark">
+              Ver todos los ejemplos →
+            </Link>
+          </p>
+        </div>
       </section>
 
       {/* Qué es Vexel */}

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PLANS, euros } from "@/lib/plans";
 import { pageMetadata } from "@/lib/site";
+import FeeNote from "@/components/fee-note";
 
 export const metadata: Metadata = pageMetadata({
   title: "Ejemplos de webs para negocios: landing, web corporativa y tienda",
@@ -125,6 +126,9 @@ export default function Portfolio() {
               inventados, para que veas qué recibes en cada uno. Pronto
               estarán aquí las webs de mis primeros clientes.
             </p>
+            <p className="mx-auto mt-4 max-w-2xl text-sm text-gray-600">
+              El primer mes de cuota es gratis. <FeeNote />
+            </p>
           </div>
 
           {sections.map((section) => (
@@ -138,7 +142,7 @@ export default function Portfolio() {
                 className="group overflow-hidden rounded-2xl border border-gray-200 bg-white transition-shadow hover:shadow-xl"
               >
                 {/* Preview bar */}
-                <div className="flex items-center justify-between border-b border-gray-100 bg-gray-light px-6 py-4">
+                <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-b border-gray-100 bg-gray-light px-6 py-4">
                   <div className="flex items-center gap-3">
                     <span className="inline-flex rounded-lg bg-primary/10 px-3 py-1 text-xs font-bold text-primary">
                       {PLANS[project.plan].name}
@@ -148,6 +152,7 @@ export default function Portfolio() {
                         {project.plan === "CUSTOM" && <span className="mr-1 font-normal text-gray-500">desde</span>}
                         {euros(PLANS[project.plan].price)}
                       </span>
+                      <span className="text-gray-500"> + {euros(PLANS[project.plan].monthly)}/mes</span>
                     </span>
                   </div>
                   <a
