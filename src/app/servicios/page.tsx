@@ -17,7 +17,7 @@ import {
   RefreshCw,
   ShieldCheck,
   Zap,
-  Code,
+  Layers,
   Lock,
   CalendarClock,
   Database,
@@ -221,7 +221,7 @@ const allFeatures = [
       "Premium: SEO avanzado y Google Search Console.",
       "Custom: SEO completo.",
     ],
-    moreEnd: `Ayuda a que te encuentren, pero nadie puede garantizar salir el primero. Si después quieres más, hay un extra mensual de ficha de Google y SEO local (${SEO_FOLLOWUP_PRICE}).`,
+    moreEnd: `Ayuda a que te encuentren, pero nadie puede garantizar salir el primero. Si después quieres más, hay un extra mensual de ficha de Google y SEO local (${SEO_FOLLOWUP_PRICE}, aparte de la cuota de mantenimiento).`,
     moreLink: { text: "Ver extras", href: "#extras" },
   },
   {
@@ -267,10 +267,10 @@ const allFeatures = [
     more: "Una web lenta hace que la gente se vaya antes de verla. La preparo para que cargue rápido en el móvil y te enseño la nota que le pone Google antes de entregarla.",
   },
   {
-    icon: Code,
-    title: "Tecnología moderna",
-    desc: "Next.js, React, Tailwind CSS. Tu web con la mejor tecnología del mercado.",
-    more: "Es con lo que está construida la web por dentro. Son herramientas actuales y muy usadas, por eso la web es rápida, segura y fácil de seguir mejorando en el futuro.",
+    icon: Layers,
+    title: "Fácil de ampliar",
+    desc: "Si tu negocio crece, a tu web se le pueden añadir páginas o funciones sin empezar de cero.",
+    more: "Puedes empezar con algo sencillo y añadir más adelante otra página, una sección nueva o un sistema de reservas. Antes de hacerlo te digo cuánto cuesta.",
   },
 ];
 
@@ -293,7 +293,7 @@ const addOns = [
     icon: Search,
     title: "Ficha de Google y SEO local",
     price: SEO_FOLLOWUP_PRICE,
-    desc: "Cada mes cuido tu ficha de Google (datos, horario y fotos), te ayudo a conseguir y responder reseñas, reviso cómo te encuentra Google y corrijo lo que falle en tu web. Te mando un resumen sencillo. Sin garantizar posiciones.",
+    desc: "Cada mes cuido tu ficha de Google (datos, horario y fotos), te ayudo a conseguir y responder reseñas, reviso cómo te encuentra Google y corrijo lo que falle en tu web. Te mando un resumen sencillo. Se suma a la cuota de mantenimiento. Sin garantizar posiciones.",
   },
 ];
 
