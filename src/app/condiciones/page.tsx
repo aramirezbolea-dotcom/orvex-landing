@@ -37,7 +37,7 @@ export default function Condiciones() {
           <h2 className="text-xl font-semibold text-dark">1. Quién presta el servicio</h2>
           <p>
             Álvaro Ramírez Bolea, que opera bajo el nombre comercial Vexel. Trabajo solo,
-            así que hablas siempre directamente conmigo. Puedes escribirme a <strong>aramirezbolea@gmail.com</strong> o llamarme al{" "}
+            así que hablas siempre directamente conmigo. Puedes escribirme a <strong>vexelwebs@gmail.com</strong> o llamarme al{" "}
             <strong>{PHONE_DISPLAY}</strong>. Más datos en el{" "}
             <Link href="/aviso-legal" className="text-primary underline hover:text-primary-dark">
               aviso legal

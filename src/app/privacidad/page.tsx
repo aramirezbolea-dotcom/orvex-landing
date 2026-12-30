@@ -21,7 +21,7 @@ export default function Privacidad() {
           <h2 className="text-xl font-semibold text-dark">1. Responsable del tratamiento</h2>
           <ul className="list-disc pl-6 space-y-1">
             <li><strong>Responsable:</strong> Álvaro Ramírez Bolea (Vexel)</li>
-            <li><strong>Email:</strong> aramirezbolea@gmail.com</li>
+            <li><strong>Email:</strong> vexelwebs@gmail.com</li>
           </ul>
         </div>
 
@@ -99,7 +99,7 @@ export default function Privacidad() {
           <p>
             Puedes pedir en cualquier momento acceder a tus datos, rectificarlos, suprimirlos,
             limitar su tratamiento, oponerte a él o solicitar su portabilidad. Solo tienes que
-            escribir a <strong>aramirezbolea@gmail.com</strong> indicando qué derecho quieres
+            escribir a <strong>vexelwebs@gmail.com</strong> indicando qué derecho quieres
             ejercer.
           </p>
           <p>
