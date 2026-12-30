@@ -27,7 +27,7 @@ export default function AvisoLegal() {
           <ul className="list-disc pl-6 space-y-1">
             <li><strong>Titular:</strong> Álvaro Ramírez Bolea, que opera bajo el nombre comercial Vexel</li>
             <li><strong>Actividad:</strong> diseño y desarrollo de páginas web</li>
-            <li><strong>Email de contacto:</strong> aramirezbolea@gmail.com</li>
+            <li><strong>Email de contacto:</strong> vexelwebs@gmail.com</li>
           </ul>
         </div>
 

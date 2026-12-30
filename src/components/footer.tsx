@@ -80,7 +80,7 @@ export default function Footer() {
                   WhatsApp
                 </a>
               </li>
-              <li>aramirezbolea@gmail.com</li>
+              <li>vexelwebs@gmail.com</li>
               <li>
                 <Link
                   href="/contacto"

@@ -9,7 +9,19 @@ const securityHeaders = [
   { key: "Content-Security-Policy", value: "frame-ancestors 'none'; base-uri 'self'; object-src 'none'" },
 ];
 
+// Las direcciones antiguas llevan a la nueva, para que sigan valiendo los enlaces
+// ya enviados. Se deja fuera el archivo con el que Google comprueba que la web es mía.
+const OLD_HOSTS = ["vexel-webs.vercel.app", "orvex-landing.vercel.app"];
+
 const nextConfig: NextConfig = {
+  async redirects() {
+    return OLD_HOSTS.map((host) => ({
+      source: "/:path((?!googlee1fa6522071c1f3e\\.html).*)",
+      has: [{ type: "host" as const, value: host }],
+      destination: "https://vexelwebs.es/:path",
+      permanent: true,
+    }));
+  },
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];
   },

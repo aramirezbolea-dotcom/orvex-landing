@@ -14,14 +14,14 @@ export default function Privacidad() {
       <div className="mx-auto max-w-3xl px-4 space-y-8 text-gray-700 leading-relaxed">
         <div>
           <h1 className="text-3xl font-bold text-dark sm:text-4xl">Política de privacidad</h1>
-          <p className="mt-2 text-sm text-gray-500">Última actualización: septiembre de 2026</p>
+          <p className="mt-2 text-sm text-gray-500">Última actualización: diciembre de 2026</p>
         </div>
 
         <div className="space-y-3">
           <h2 className="text-xl font-semibold text-dark">1. Responsable del tratamiento</h2>
           <ul className="list-disc pl-6 space-y-1">
             <li><strong>Responsable:</strong> Álvaro Ramírez Bolea (Vexel)</li>
-            <li><strong>Email:</strong> aramirezbolea@gmail.com</li>
+            <li><strong>Email:</strong> vexelwebs@gmail.com</li>
           </ul>
         </div>
 
@@ -79,7 +79,7 @@ export default function Privacidad() {
             proveedores, que tratan los datos solo por mi cuenta:
           </p>
           <ul className="list-disc pl-6 space-y-1">
-            <li><strong>Vercel</strong>: alojamiento de la web.</li>
+            <li><strong>Netlify</strong>: alojamiento de la web.</li>
             <li><strong>Neon</strong>: base de datos, con servidores en la Unión Europea (Alemania).</li>
             <li><strong>Resend</strong>: envío de los emails de confirmación.</li>
           </ul>
@@ -99,7 +99,7 @@ export default function Privacidad() {
           <p>
             Puedes pedir en cualquier momento acceder a tus datos, rectificarlos, suprimirlos,
             limitar su tratamiento, oponerte a él o solicitar su portabilidad. Solo tienes que
-            escribir a <strong>aramirezbolea@gmail.com</strong> indicando qué derecho quieres
+            escribir a <strong>vexelwebs@gmail.com</strong> indicando qué derecho quieres
             ejercer.
           </p>
           <p>
@@ -122,11 +122,6 @@ export default function Privacidad() {
           <p>
             Esta web no utiliza cookies de análisis, publicidad ni seguimiento. Solo podría usar las
             estrictamente técnicas necesarias para que funcione, que no requieren consentimiento.
-          </p>
-          <p>
-            Para saber cuántas personas visitan la web y qué páginas miran uso Vercel Web Analytics.
-            Funciona sin cookies, no te identifica y solo ofrece cifras agregadas (páginas vistas,
-            país y origen de la visita).
           </p>
         </div>
       </div>

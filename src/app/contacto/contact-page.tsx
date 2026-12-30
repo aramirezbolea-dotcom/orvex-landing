@@ -95,7 +95,7 @@ export default function ContactPage() {
                 <div>
                   <h3 className="font-semibold text-dark">Email</h3>
                   <p className="text-sm text-gray-600">
-                    aramirezbolea@gmail.com
+                    vexelwebs@gmail.com
                   </p>
                 </div>
               </div>
@@ -423,7 +423,7 @@ function ContactForm({ initialPlan }: { initialPlan: PlanValue }) {
             Responsable: Álvaro Ramírez Bolea (Vexel). Usaré tus
             datos solo para responder a tu solicitud y no los cederé a
             terceros. Puedes ejercer tus derechos escribiendo a
-            aramirezbolea@gmail.com. Más información en la{" "}
+            vexelwebs@gmail.com. Más información en la{" "}
             <Link href="/privacidad" className="underline hover:text-primary">
               política de privacidad
             </Link>

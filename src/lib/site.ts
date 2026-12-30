@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 
-// Si algún día la web pasa a un dominio propio, basta con poner esta variable en Vercel
-// (NEXT_PUBLIC_SITE_URL=https://tudominio.com) y todo el SEO se actualiza solo.
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://vexel-webs.vercel.app").replace(/\/$/, "");
+// La dirección pública de la web. De aquí salen las direcciones que ve Google.
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://vexelwebs.es").replace(/\/$/, "");
 export const SITE_NAME = "Vexel";
 
 export const SITE_TITLE = "Diseño web para negocios en Madrid y toda España | Vexel";
