@@ -1,10 +1,10 @@
-import Image from "next/image";
 import Link from "next/link";
 import { MONTHLY_CHANGES, REVISION_ROUNDS } from "@/lib/terms";
 import { WHATSAPP_URL } from "@/lib/contact";
 import WhatsAppIcon from "@/components/whatsapp-icon";
 import HeroVideo from "@/components/hero-video";
 import FeeNote from "@/components/fee-note";
+import ExampleCard from "@/components/example-card";
 import { PLANS, PAINTERS_PRICE, euros, type PlanKey } from "@/lib/plans";
 
 const examples = [
@@ -121,35 +121,15 @@ export default function Home() {
           </div>
           <div className="mt-10 grid gap-6 lg:grid-cols-3">
             {examples.map((example) => (
-              <a
+              <ExampleCard
                 key={example.url}
-                href={example.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group overflow-hidden rounded-2xl border border-gray-200 bg-white transition-shadow hover:shadow-xl"
-              >
-                <Image
-                  src={example.image}
-                  alt={`Portada de la web de ejemplo ${example.name}`}
-                  width={800}
-                  height={500}
-                  sizes="(min-width: 1024px) 360px, 100vw"
-                  className="h-auto w-full border-b border-gray-100"
-                />
-                <div className="p-5">
-                  <p className="text-xs font-semibold tracking-widest text-primary uppercase">
-                    {example.sector}
-                  </p>
-                  <h3 className="mt-1 text-lg font-bold text-dark">{example.name}</h3>
-                  <p className="mt-1 text-sm text-gray-500">
-                    <span className="font-semibold text-dark">{euros(example.price)}</span> +{" "}
-                    {euros(PLANS.STARTER.monthly)}/mes opcional
-                  </p>
-                  <p className="mt-2 text-sm font-medium text-primary group-hover:text-primary-dark">
-                    Ver en vivo →
-                  </p>
-                </div>
-              </a>
+                label={example.sector}
+                name={example.name}
+                url={example.url}
+                image={example.image}
+                price={euros(example.price)}
+                monthly={euros(PLANS.STARTER.monthly)}
+              />
             ))}
           </div>
           <p className="mt-8 text-center">
