@@ -77,7 +77,10 @@ export default function Condiciones() {
               cuota se cobra {FREE_MAINTENANCE_DAYS} días después de pagar la web, en la misma
               tarjeta, y a partir de ahí cada mes (ver los puntos 9 y 10).
             </li>
-            <li>Puedes pagar con tarjeta, Apple Pay o Google Pay, a través de Stripe.</li>
+            <li>
+              Puedes pagar con tarjeta, Apple Pay o Google Pay, a través de Stripe. Si no contratas el
+              mantenimiento, también con Bizum.
+            </li>
             <li>
               La web se publica en tu dominio una vez pagada. Hasta entonces la puedes ver y
               revisar en el enlace de prueba.

@@ -4,7 +4,7 @@ import { FREE_MAINTENANCE_DAYS, MONTHLY_CHANGES, REVISION_ROUNDS, UNPAID_GRACE_D
 export const questions = [
   {
     q: "¿Cuándo pago la web?",
-    a: `Al entregarla. No pagas nada por adelantado: primero ves la web terminada en un enlace de prueba y, cuando te parece bien, la pagas y la publico en tu dominio. Puedes pagar con tarjeta, Apple Pay o Google Pay. Si contratas el mantenimiento, el primer mes es gratis: la primera cuota se cobra ${FREE_MAINTENANCE_DAYS} días después en la misma tarjeta, y luego cada mes.`,
+    a: `Al entregarla. No pagas nada por adelantado: primero ves la web terminada en un enlace de prueba y, cuando te parece bien, la pagas y la publico en tu dominio. Puedes pagar con tarjeta, Apple Pay o Google Pay y, si no contratas el mantenimiento, también con Bizum. Si contratas el mantenimiento, el primer mes es gratis: la primera cuota se cobra ${FREE_MAINTENANCE_DAYS} días después en la misma tarjeta, y luego cada mes.`,
   },
   {
     q: "¿El precio lleva IVA?",
