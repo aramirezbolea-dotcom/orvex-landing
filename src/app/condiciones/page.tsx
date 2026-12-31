@@ -64,7 +64,10 @@ export default function Condiciones() {
         <div className="space-y-3">
           <h2 className="text-xl font-semibold text-dark">3. Precio y pago</h2>
           <ul className="list-disc pl-6 space-y-1">
-            <li>El precio es el que aparece en la propuesta y no cambia sin tu aprobación.</li>
+            <li>
+              El precio es el que aparece en la propuesta, <strong>con el IVA incluido</strong>, y no
+              cambia sin tu aprobación. La cuota mensual también lo incluye.
+            </li>
             <li>
               <strong>No pagas nada por adelantado.</strong> La web se paga entera al entregarla,
               cuando ya la has visto terminada.

@@ -7,6 +7,10 @@ export const questions = [
     a: `Al entregarla. No pagas nada por adelantado: primero ves la web terminada en un enlace de prueba y, cuando te parece bien, la pagas y la publico en tu dominio. Puedes pagar con tarjeta, Apple Pay o Google Pay. Si contratas el mantenimiento, el primer mes es gratis: la primera cuota se cobra ${FREE_MAINTENANCE_DAYS} días después en la misma tarjeta, y luego cada mes.`,
   },
   {
+    q: "¿El precio lleva IVA?",
+    a: "Sí. Todos los precios de esta web llevan el IVA incluido, también la cuota mensual: no se te suma nada más.",
+  },
+  {
     q: "¿Y si no me gusta?",
     a: `Antes de construir nada te enseño un boceto. Si no te convence, lo dejamos ahí sin coste. Después, con la web ya hecha, tienes ${REVISION_ROUNDS} rondas de cambios incluidas para dejarla a tu gusto.`,
   },

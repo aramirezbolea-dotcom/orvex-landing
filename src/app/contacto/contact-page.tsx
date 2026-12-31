@@ -385,6 +385,7 @@ function ContactForm({ initialPlan }: { initialPlan: PlanValue }) {
                 </option>
               ))}
             </select>
+            <p className="mt-1.5 text-xs text-gray-500">Precios con IVA incluido.</p>
           </div>
 
           <div>

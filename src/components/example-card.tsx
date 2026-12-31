@@ -35,7 +35,7 @@ export default function ExampleCard({
         <p className="text-xs font-semibold tracking-widest text-primary uppercase">{label}</p>
         <h3 className="mt-1 text-lg font-bold text-dark">{name}</h3>
         <p className="mt-1 text-sm text-gray-500">
-          <span className="font-semibold text-dark">{price}</span> + {monthly}/mes opcional
+          <span className="font-semibold text-dark">{price}</span> + {monthly}/mes opcional · IVA incluido
         </p>
         <p className="mt-2 text-sm font-medium text-primary group-hover:text-primary-dark">
           Ver en vivo →

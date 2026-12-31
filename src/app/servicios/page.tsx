@@ -348,7 +348,7 @@ export default function Servicios() {
             </h1>
             <p className="mx-auto mt-4 max-w-2xl text-gray-600">
               El mantenimiento mensual es opcional en todos los planes. Si lo quieres, incluye
-              el hosting y el primer mes es gratis. Sin sorpresas.
+              el hosting y el primer mes es gratis. Todos los precios llevan el IVA incluido.
             </p>
           </div>
 
@@ -379,12 +379,12 @@ export default function Servicios() {
                   />
                   <h2 className="text-xl font-bold">{plan.name}</h2>
                   <p className="text-sm opacity-80 mt-1">{plan.tagline}</p>
-                  <div className="mt-4 flex items-baseline gap-1">
+                  <div className="mt-4 flex flex-wrap items-baseline gap-x-1">
                     <span className="text-3xl font-extrabold">
                       {plan.key === "CUSTOM" && <span className="mr-1 text-base font-semibold opacity-80">desde</span>}
                       {euros(plan.price)}
                     </span>
-                    <span className="text-sm opacity-70">único</span>
+                    <span className="text-sm opacity-70">único · IVA incluido</span>
                   </div>
                   <div className="text-sm opacity-80 mt-1">
                     + {plan.monthly}€/mes de mantenimiento, opcional (primer mes gratis)
@@ -537,7 +537,7 @@ export default function Servicios() {
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-gray-600">
               Amplía tu web con funcionalidades adicionales. Se presupuestan
-              aparte según tus necesidades.
+              aparte según tus necesidades. Los precios llevan el IVA incluido.
             </p>
           </div>
 
