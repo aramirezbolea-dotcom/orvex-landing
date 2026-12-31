@@ -159,6 +159,7 @@ export default function Home() {
                   {euros(PLANS[key].price)}
                 </p>
                 <p className="mt-1 text-sm text-gray-500">+ {euros(PLANS[key].monthly)}/mes opcional</p>
+                <p className="mt-1 text-xs text-gray-500">IVA incluido</p>
                 <ul className="mt-5 space-y-2 text-sm text-gray-600">
                   {points.map((point) => (
                     <li key={point} className="flex gap-2">
